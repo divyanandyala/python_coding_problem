@@ -1,3 +1,5 @@
+#student
+
 def calculate_grade(marks):
     total = sum(marks)
     average = total / len(marks)
