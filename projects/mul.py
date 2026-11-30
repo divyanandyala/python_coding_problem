@@ -1,3 +1,5 @@
+#multiplication
+
 def multiplication_table(n):
 
     for i in range(1, 11):
